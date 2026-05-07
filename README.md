@@ -1,1 +1,1 @@
-# electra-platform-showcase
+$content
